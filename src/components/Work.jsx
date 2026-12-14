@@ -22,8 +22,8 @@ const videos = [
     featured: true
   },
   {
-    id: 'W9YKkftu4B4',
-    title: 'Social Media Marketing Agency (SMMA) Edit',
+    id: 'cfle6qf6Cfk',
+    title: 'Real Estate Retention Edit',
     tag: 'Retention Edits',
     featured: false
   }
