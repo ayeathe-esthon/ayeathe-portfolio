@@ -13,7 +13,7 @@ function About() {
 
       <div className="about-container">
         <div className="about-image">
-          <img src={glasses} alt="Ayeathe" />
+          <img src={glasses} alt="Ayeathe Esthon" />
         </div>
 
         <div className="about-text">
